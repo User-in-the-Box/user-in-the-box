@@ -6,3 +6,15 @@
 
 1.1.0
 - Breaking change: Added kwargs to close(**kwars) method. Previous versions do not accept arguments for close() method.
+
+
+2.1.0
+- Compatible with NumPy 2.x, MuJoCo 3.x/4.x, Stable-Baselines3 >= 2.4, gymnasium 1.x, Matplotlib >= 3.9 and Python 3.12-3.14,
+  while still supporting MuJoCo 2.3.5, SB3 2.2.1 and NumPy 1.26 (#20). The `mujoco` and `stable_baselines3` pins are now lower bounds.
+- `collision="predefined"` is replaced by contype/conaffinity 0 (only explicit `<pair>` contacts, as before); model semantics on
+  MuJoCo 2.3.5 are unchanged.
+- PPO workers are created with a picklable loader, so SubprocVecEnv also works with the spawn start method (Windows/macOS);
+  a single worker uses DummyVecEnv.
+- Bug fixes: `shoulder_variant="patch-v2"`, the Composite effort model, depth rendering without pyplot, FixedEye on non-world
+  bodies, OpenGL context cleanup when several simulators are used in one process.
+- Prebuilt simulators in `simulators/` still use their own cloned code and require MuJoCo 2.3.x.
