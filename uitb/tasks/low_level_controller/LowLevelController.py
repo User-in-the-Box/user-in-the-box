@@ -30,7 +30,7 @@ class LowLevelController(BaseTask):
     self._independent_joints = []
     for joint in joints:
       joint_id = mujoco.mj_name2id(model, mujoco.mjtObj.mjOBJ_JOINT, joint)
-      if model.jnt_type[joint_id] not in [mujoco.mjtJoint.mjJNT_HINGE, mujoco.mjtJoint.mjJNT_SLIDE]:
+      if int(model.jnt_type[joint_id]) not in (int(mujoco.mjtJoint.mjJNT_HINGE), int(mujoco.mjtJoint.mjJNT_SLIDE)):
         raise NotImplementedError(f"Only 'hinge' and 'slide' joints are supported, joint "
                                   f"{joint} is of type {mujoco.mjtJoint(model.jnt_type[joint_id]).name}")
       self._independent_dofs.append(model.jnt_qposadr[joint_id])

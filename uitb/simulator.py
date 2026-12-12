@@ -413,7 +413,7 @@ class Simulator(gym.Env):
         joints = self.config["llc"]["joints"]
         for joint in joints:
           joint_id = mujoco.mj_name2id(self._model, mujoco.mjtObj.mjOBJ_JOINT, joint)
-          if self._model.jnt_type[joint_id] not in [mujoco.mjtJoint.mjJNT_HINGE, mujoco.mjtJoint.mjJNT_SLIDE]:
+          if int(self._model.jnt_type[joint_id]) not in (int(mujoco.mjtJoint.mjJNT_HINGE), int(mujoco.mjtJoint.mjJNT_SLIDE)):
             raise NotImplementedError(f"Only 'hinge' and 'slide' joints are supported, joint "
                                   f"{joint} is of type {mujoco.mjtJoint(self._model.jnt_type[joint_id]).name}")
           self._independent_dofs.append(self._model.jnt_qposadr[joint_id])

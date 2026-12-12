@@ -1,3 +1,4 @@
+import copy
 import xml.etree.ElementTree as ET
 
 def create(root, name):
@@ -12,12 +13,20 @@ def copy_or_append(name, src, dst):
     return
 
   if dst.find(name) is None:
-    if name == "default" and "class" in element.attrib:
-      wrapper = ET.Element("default")
-      wrapper.append(element)
-      dst.append(wrapper)
-    else:
-      dst.append(element)
+    if name == "default":
+      # MuJoCo < 3 renamed the main default class when the top-level <default> had a class attribute, so its settings
+      # applied to every element. MuJoCo >= 3 forbids that; keep the old behaviour by copying the settings of a
+      # single named class into the main default (the named class stays for elements that reference it).
+      if "class" in element.attrib:
+        wrapper = ET.Element("default")
+        wrapper.append(element)
+        element = wrapper
+      leaves = [child for child in element if child.tag != "default"]
+      classes = [child for child in element if child.tag == "default"]
+      if not leaves and len(classes) == 1:
+        for idx, child in enumerate(child for child in classes[0] if child.tag != "default"):
+          element.insert(idx, copy.deepcopy(child))
+    dst.append(element)
   else:
     dst_el = dst.find(name)
     if name == "default" and "class" not in element.attrib:

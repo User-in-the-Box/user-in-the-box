@@ -80,7 +80,7 @@ class BaseBMModel(ABC):
       qpos = []
       dofs = []
       for joint_idx in joint_indices:
-        if model.jnt_type[joint_idx] not in [mujoco.mjtJoint.mjJNT_HINGE, mujoco.mjtJoint.mjJNT_SLIDE]:
+        if int(model.jnt_type[joint_idx]) not in (int(mujoco.mjtJoint.mjJNT_HINGE), int(mujoco.mjtJoint.mjJNT_SLIDE)):
           raise NotImplementedError(f"Only 'hinge' and 'slide' joints are supported, joint "
                                     f"{self._joint_names[joint_idx]} is of type {mujoco.mjtJoint(model.jnt_type[joint_idx]).name}")
         qpos.append(model.jnt_qposadr[joint_idx])

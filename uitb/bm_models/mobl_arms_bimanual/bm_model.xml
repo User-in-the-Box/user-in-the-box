@@ -434,7 +434,7 @@
                             <site name="MPthumb_r_cylinder_EPB_r_7_sidesite" pos="0.04946 -0.03865 -0.02816" size="0.0005"/>
                             <site name="MPthumb_r_cylinder_EPB_r_6_sidesite" pos="0.04422 -0.033 -0.02422" size="0.0005"/>
                             <body name="FPL_r_FPL-P5_r" pos="0 0 0">
-                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                               <joint name="FPL_r_FPL-P5_r_x" type="slide" axis="1 0 0" range="0.01549 0.01869"/>
                               <joint name="FPL_r_FPL-P5_r_y" type="slide" axis="0 1 0" range="-0.00078 0.00882"/>
                               <joint name="FPL_r_FPL-P5_r_z" type="slide" axis="0 0 1" range="-0.02087 -0.01547"/>
@@ -448,7 +448,7 @@
                             <site name="FPL_r_FPL-P11_r" pos="0.03533 -0.076560000000000003 -0.041180000000000001"/>
                             <site name="IPthumb_r_cylinder_FPL_r_10_sidesite" pos="0.03521 -0.07024 -0.03913" size="0.0005"/>
                             <body name="APL_r_APL-P6_r" pos="0 0 0">
-                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                               <joint name="APL_r_APL-P6_r_x" type="slide" axis="1 0 0" range="0.03135 0.03385"/>
                               <joint name="APL_r_APL-P6_r_y" type="slide" axis="0 1 0" range="0.00534 0.00634"/>
                               <joint name="APL_r_APL-P6_r_z" type="slide" axis="0 0 1" range="-0.01245 -0.00745"/>
@@ -492,7 +492,7 @@
                         <site name="SUP_r_SUP-P2_r" pos="0.01201 -0.051700000000000003 -0.00107"/>
                         <site name="SUP_r_cylinder_SUP_r_2_sidesite" pos="0.002988 -0.04137 -0.002661" size="0.0005"/>
                         <body name="BIClong_r_default" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="BIClong_r_default_x" type="slide" axis="1 0 0" range="-0.0055 0.01096"/>
                           <joint name="BIClong_r_default_y" type="slide" axis="0 1 0" range="-0.0392 -0.0282"/>
                           <joint name="BIClong_r_default_z" type="slide" axis="0 0 1" range="-0.01358 -0.01"/>
@@ -500,7 +500,7 @@
                         </body>
                         <site name="BIClong_r_BIClong-P11_r" pos="-0.002 -0.037499999999999999 -0.002"/>
                         <body name="BICshort_r_default" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="BICshort_r_default_x" type="slide" axis="1 0 0" range="-0.0055 0.01096"/>
                           <joint name="BICshort_r_default_y" type="slide" axis="0 1 0" range="-0.0392 -0.0282"/>
                           <joint name="BICshort_r_default_z" type="slide" axis="0 0 1" range="-0.01358 -0.01"/>
@@ -517,7 +517,7 @@
                         <site name="ECU_r_torus_ECU_r_5_sidesite" pos="-0.009646 -0.2417 0.03189" size="0.0005"/>
                         <site name="FCR_r_FCR-P2_r" pos="0.021100000000000001 -0.21942999999999999 0.0012700000000000001"/>
                         <body name="FCU_r_FCU-P2_r" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="FCU_r_FCU-P2_r_x" type="slide" axis="1 0 0" range="0.00279 0.01869"/>
                           <joint name="FCU_r_FCU-P2_r_y" type="slide" axis="0 1 0" range="-0.1841 -0.1821"/>
                           <joint name="FCU_r_FCU-P2_r_z" type="slide" axis="0 0 1" range="0.0002 0.0069"/>
@@ -526,7 +526,7 @@
                         <site name="FCU_r_FCU-P3_r" pos="0.01082 -0.22327 0.0096900000000000007"/>
                         <site name="PL_r_PL-P2_r" pos="0.025309999999999999 -0.23915 -0.0027599999999999999"/>
                         <body name="PT_r_PT-P4_r" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="PT_r_PT-P4_r_x" type="slide" axis="1 0 0" range="0.0236 0.0254"/>
                           <joint name="PT_r_PT-P4_r_y" type="slide" axis="0 1 0" range="-0.1088 -0.0934"/>
                           <joint name="PT_r_PT-P4_r_z" type="slide" axis="0 0 1" range="0.0094 0.0198"/>
@@ -544,7 +544,7 @@
                         <site name="FDPM_r_FDPM-P2_r" pos="0.019060000000000001 -0.18643999999999999 0.0078499999999999993"/>
                         <site name="FDPI_r_FDPI-P2_r" pos="0.020799999999999999 -0.18559999999999999 0.0091500000000000001"/>
                         <body name="EDCL_r_EDCL-P2_r" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCL_r_EDCL-P2_r_x" type="slide" axis="1 0 0" range="-0.0095 0.0121"/>
                           <joint name="EDCL_r_EDCL-P2_r_y" type="slide" axis="0 1 0" range="-0.04018 -0.03508"/>
                           <joint name="EDCL_r_EDCL-P2_r_z" type="slide" axis="0 0 1" range="0.01055 0.01405"/>
@@ -552,7 +552,7 @@
                         </body>
                         <site name="EDCL_r_EDCL-P3_r" pos="0.0099299999999999996 -0.22303999999999999 0.036179999999999997"/>
                         <body name="EDCR_r_EDCR-P2_r" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCR_r_EDCR-P2_r_x" type="slide" axis="1 0 0" range="-0.0082 0.0134"/>
                           <joint name="EDCR_r_EDCR-P2_r_y" type="slide" axis="0 1 0" range="-0.04121 -0.03611"/>
                           <joint name="EDCR_r_EDCR-P2_r_z" type="slide" axis="0 0 1" range="0.01202 0.01552"/>
@@ -560,7 +560,7 @@
                         </body>
                         <site name="EDCR_r_EDCR-P3_r" pos="0.0088199999999999997 -0.22366 0.042840000000000003"/>
                         <body name="EDCM_r_EDCM-P2_r" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCM_r_EDCM-P2_r_x" type="slide" axis="1 0 0" range="-0.00764 0.01396"/>
                           <joint name="EDCM_r_EDCM-P2_r_y" type="slide" axis="0 1 0" range="-0.04078 -0.03568"/>
                           <joint name="EDCM_r_EDCM-P2_r_z" type="slide" axis="0 0 1" range="0.01178 0.01528"/>
@@ -568,7 +568,7 @@
                         </body>
                         <site name="EDCM_r_EDCM-P3_r" pos="0.0144 -0.22323000000000001 0.042229999999999997"/>
                         <body name="EDCI_r_EDCI-P2_r" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCI_r_EDCI-P2_r_x" type="slide" axis="1 0 0" range="-0.00852 0.01308"/>
                           <joint name="EDCI_r_EDCI-P2_r_y" type="slide" axis="0 1 0" range="-0.04048 -0.03538"/>
                           <joint name="EDCI_r_EDCI-P2_r_z" type="slide" axis="0 0 1" range="0.01133 0.01483"/>
@@ -601,7 +601,7 @@
                       <site name="ANC_r_ANC-P2_r" pos="-0.025319999999999999 -0.00124 0.0060000000000000001"/>
                       <site name="SUP_r_SUP-P3_r" pos="-0.013599999999999999 -0.033840000000000002 0.020129999999999999"/>
                       <body name="BRA_r_BRA-P3_r" pos="0 0 0.0009">
-                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                         <joint name="BRA_r_BRA-P3_r_x" type="slide" axis="1 0 0" range="-0.0032 0.00498"/>
                         <joint name="BRA_r_BRA-P3_r_y" type="slide" axis="0 1 0" range="-0.0239 -0.01463"/>
                         <site name="BRA_r_BRA-P3_r"/>
@@ -612,7 +612,7 @@
                       <site name="ECU_r_ECU-P4_r" pos="-0.017930000000000001 -0.095729999999999996 0.032779999999999997"/>
                       <site name="PT_r_PT-P2_r" pos="0.0084600000000000005 -0.033730000000000003 -0.014319999999999999"/>
                       <body name="PT_r_PT-P3_r" pos="0 0 0">
-                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                         <joint name="PT_r_PT-P3_r_x" type="slide" axis="1 0 0" range="0.00554 0.01884"/>
                         <joint name="PT_r_PT-P3_r_y" type="slide" axis="0 1 0" range="-0.06946 -0.06086"/>
                         <joint name="PT_r_PT-P3_r_z" type="slide" axis="0 0 1" range="-0.00944 0.00506"/>
@@ -649,7 +649,7 @@
                     <geom name="DELT1hh_r_ellipsoid_DELT1_r" type="sphere" euler="0.05847 1.005 0.5704" pos="-0.0139 -0.0127 -0.0262" size="0.03" rgba="0.19 0.83 0.78 0.2" group="2"/>
                     <site name="DELT2_r_DELT2-P1_r" pos="0.0046100000000000004 -0.13611000000000001 0.0055999999999999999"/>
                     <body name="DELT2_r_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="DELT2_r_default_x" type="slide" axis="1 0 0" range="0 0.03804"/>
                       <joint name="DELT2_r_default_y" type="slide" axis="0 1 0" range="-0.0619 -0.06012"/>
                       <joint name="DELT2_r_default_z" type="slide" axis="0 0 1" range="0.00208 0.02532"/>
@@ -668,12 +668,12 @@
                     <site name="TMIN_r_TMIN-P1_r" pos="-0.0012700000000000001 -0.01259 0.021999999999999999"/>
                     <site name="TMAJ_r_TMAJ-P1_r" pos="0.0099799999999999993 -0.054190000000000002 -0.0056800000000000002"/>
                     <body name="TMAJ_r_default" pos="0.009 -0.05419 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="TMAJ_r_default_z" type="slide" axis="0 0 1" range="-0.009 -0.00568"/>
                       <site name="TMAJ_r_default"/>
                     </body>
                     <body name="TMAJ_r_default_0" pos="0.009 -0.05419 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="TMAJ_r_default_0_z" type="slide" axis="0 0 1" range="-0.009 -0.00568"/>
                       <site name="TMAJ_r_default_0"/>
                     </body>
@@ -682,7 +682,7 @@
                     <site name="LAT_TMAJhh_r_cylinder_TMAJ_r_1_sidesite" pos="0.009 -0.05419 0" size="0.0005"/>
                     <site name="PECM1_r_PECM1-P1_r" pos="0.011690000000000001 -0.041910000000000003 0.0077999999999999996"/>
                     <body name="PECM1_r_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="PECM1_r_default_x" type="slide" axis="1 0 0" range="0.01615 0.02205"/>
                       <joint name="PECM1_r_default_y" type="slide" axis="0 1 0" range="-0.04045 -0.01975"/>
                       <joint name="PECM1_r_default_z" type="slide" axis="0 0 1" range="-0.00577 0.00863"/>
@@ -691,7 +691,7 @@
                     <site name="PEC12hum_r_cylinder_PECM1_r_2_sidesite" pos="0 0 0" size="0.0005"/>
                     <site name="PECM2_r_PECM2-P1_r" pos="0.01274 -0.042889999999999998 0.0078499999999999993"/>
                     <body name="PECM2_r_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="PECM2_r_default_x" type="slide" axis="1 0 0" range="0.01453 0.02043"/>
                       <joint name="PECM2_r_default_y" type="slide" axis="0 1 0" range="-0.04568 -0.02498"/>
                       <joint name="PECM2_r_default_z" type="slide" axis="0 0 1" range="-0.00687 0.00753"/>
@@ -700,7 +700,7 @@
                     <site name="PEC12hum_r_cylinder_PECM2_r_2_sidesite" pos="0 0 0" size="0.0005"/>
                     <site name="PECM3_r_PECM3-P1_r" pos="0.01269 -0.043749999999999997 0.0074999999999999997"/>
                     <body name="PECM3_r_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="PECM3_r_default_x" type="slide" axis="1 0 0" range="0.01243 0.01833"/>
                       <joint name="PECM3_r_default_y" type="slide" axis="0 1 0" range="-0.05157 -0.0401"/>
                       <joint name="PECM3_r_default_z" type="slide" axis="0 0 1" range="-0.01807 0.000123"/>
@@ -709,12 +709,12 @@
                     <site name="PEC3hum_r_cylinder_PECM3_r_2_sidesite" pos="0 0 0" size="0.0005"/>
                     <site name="LAT1_r_LAT1-P1_r" pos="0.010500000000000001 -0.03415 -0.0065300000000000002"/>
                     <body name="LAT1_r_default" pos="0.01 -0.035 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT1_r_default_z" type="slide" axis="0 0 1" range="-0.008893 -0.00653"/>
                       <site name="LAT1_r_default"/>
                     </body>
                     <body name="LAT1_r_default_0" pos="0.01 -0.035 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT1_r_default_0_z" type="slide" axis="0 0 1" range="-0.009 -0.00653"/>
                       <site name="LAT1_r_default_0"/>
                     </body>
@@ -723,14 +723,14 @@
                     <site name="LAT_TMAJhh_r_cylinder_LAT1_r_1_sidesite" pos="0.01 -0.035 0" size="0.0005"/>
                     <site name="LAT2_r_LAT2-P1_r" pos="0.0096799999999999994 -0.040710000000000003 -0.00611"/>
                     <body name="LAT2_r_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT2_r_default_x" type="slide" axis="1 0 0" range="0.008 0.00968"/>
                       <joint name="LAT2_r_default_y" type="slide" axis="0 1 0" range="-0.043 -0.04071"/>
                       <joint name="LAT2_r_default_z" type="slide" axis="0 0 1" range="-0.01 -0.00611"/>
                       <site name="LAT2_r_default"/>
                     </body>
                     <body name="LAT2_r_default_0" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT2_r_default_0_x" type="slide" axis="1 0 0" range="0.007999 0.00968"/>
                       <joint name="LAT2_r_default_0_y" type="slide" axis="0 1 0" range="-0.04339 -0.04071"/>
                       <joint name="LAT2_r_default_0_z" type="slide" axis="0 0 1" range="-0.0101 -0.00611"/>
@@ -741,14 +741,14 @@
                     <site name="LAT_TMAJhh_r_cylinder_LAT2_r_1_sidesite" pos="0 1.735e-18 0" size="0.0005"/>
                     <site name="LAT3_r_LAT3-P1_r" pos="0.01208 -0.039219999999999998 -0.0041599999999999996"/>
                     <body name="LAT3_r_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT3_r_default_x" type="slide" axis="1 0 0" range="0.01 0.01208"/>
                       <joint name="LAT3_r_default_y" type="slide" axis="0 1 0" range="-0.041 -0.03922"/>
                       <joint name="LAT3_r_default_z" type="slide" axis="0 0 1" range="-0.009 -0.00416"/>
                       <site name="LAT3_r_default"/>
                     </body>
                     <body name="LAT3_r_default_0" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT3_r_default_0_x" type="slide" axis="1 0 0" range="0.01 0.01208"/>
                       <joint name="LAT3_r_default_0_y" type="slide" axis="0 1 0" range="-0.041 -0.03922"/>
                       <joint name="LAT3_r_default_0_z" type="slide" axis="0 0 1" range="-0.009 -0.00416"/>
@@ -791,7 +791,7 @@
                     <site name="BICshort_r_BICshort-P5_r" pos="0.022800000000000001 -0.1754 -0.0063"/>
                     <site name="BRA_r_BRA-P1_r" pos="0.0067999999999999996 -0.1739 -0.0035999999999999999"/>
                     <body name="BRA_r_BRA-P2_r" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="BRA_r_BRA-P2_r_x" type="slide" axis="1 0 0" range="0.0068 0.01894"/>
                       <joint name="BRA_r_BRA-P2_r_y" type="slide" axis="0 1 0" range="-0.2856 -0.1739"/>
                       <joint name="BRA_r_BRA-P2_r_z" type="slide" axis="0 0 1" range="-0.01105 -0.0036"/>
@@ -841,42 +841,42 @@
             <site name="TMAJ_r_TMAJ-P2_r" pos="-0.10264 -0.10319 -0.058290000000000002"/>
             <site name="TMAJ_r_TMAJ-P3_r" pos="-0.10489 -0.10895000000000001 -0.071169999999999997"/>
             <body name="LAT1_r_default_1" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT1_r_default_1_x" type="slide" axis="1 0 0" range="-0.08157 -0.07947"/>
               <joint name="LAT1_r_default_1_y" type="slide" axis="0 1 0" range="-0.08581 -0.05061"/>
               <joint name="LAT1_r_default_1_z" type="slide" axis="0 0 1" range="-0.03628 -0.02188"/>
               <site name="LAT1_r_default_1"/>
             </body>
             <body name="LAT1_r_default_2" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT1_r_default_2_x" type="slide" axis="1 0 0" range="-0.1121 -0.1064"/>
               <joint name="LAT1_r_default_2_y" type="slide" axis="0 1 0" range="-0.09779 -0.04699"/>
               <joint name="LAT1_r_default_2_z" type="slide" axis="0 0 1" range="-0.09522 -0.05322"/>
               <site name="LAT1_r_default_2"/>
             </body>
             <body name="LAT2_r_default_1" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT2_r_default_1_x" type="slide" axis="1 0 0" range="-0.0905 -0.0764"/>
               <joint name="LAT2_r_default_1_y" type="slide" axis="0 1 0" range="-0.1022 -0.0717"/>
               <joint name="LAT2_r_default_1_z" type="slide" axis="0 0 1" range="-0.03098 -0.01808"/>
               <site name="LAT2_r_default_1"/>
             </body>
             <body name="LAT2_r_default_2" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT2_r_default_2_x" type="slide" axis="1 0 0" range="-0.1299 -0.1005"/>
               <joint name="LAT2_r_default_2_y" type="slide" axis="0 1 0" range="-0.1397 -0.07529"/>
               <joint name="LAT2_r_default_2_z" type="slide" axis="0 0 1" range="-0.1247 -0.05258"/>
               <site name="LAT2_r_default_2"/>
             </body>
             <body name="LAT3_r_default_1" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT3_r_default_1_x" type="slide" axis="1 0 0" range="-0.112 -0.05678"/>
               <joint name="LAT3_r_default_1_y" type="slide" axis="0 1 0" range="-0.133 -0.09893"/>
               <joint name="LAT3_r_default_1_z" type="slide" axis="0 0 1" range="-0.0386 -0.0213"/>
               <site name="LAT3_r_default_1"/>
             </body>
             <body name="LAT3_r_default_2" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT3_r_default_2_x" type="slide" axis="1 0 0" range="-0.1311 -0.09449"/>
               <joint name="LAT3_r_default_2_y" type="slide" axis="0 1 0" range="-0.1755 -0.1011"/>
               <joint name="LAT3_r_default_2_z" type="slide" axis="0 0 1" range="-0.1342 -0.04406"/>
@@ -1285,7 +1285,7 @@
                             <site name="MPthumb_l_cylinder_EPB_l_7_sidesite" pos="0.04946 -0.03865 0.02816" size="0.0005"/>
                             <site name="MPthumb_l_cylinder_EPB_l_6_sidesite" pos="0.04422 -0.033 0.02422" size="0.0005"/>
                             <body name="FPL_l_FPL-P5_l" pos="0 0 0">
-                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                               <joint name="FPL_l_FPL-P5_l_x" type="slide" axis="1 0 0" range="0.01549 0.01869"/>
                               <joint name="FPL_l_FPL-P5_l_y" type="slide" axis="0 1 0" range="-0.00078 0.00882"/>
                               <joint name="FPL_l_FPL-P5_l_z" type="slide" axis="0 0 1" range="0.01547 0.02087"/>
@@ -1299,7 +1299,7 @@
                             <site name="FPL_l_FPL-P11_l" pos="0.03533 -0.076560000000000003 0.041180000000000001"/>
                             <site name="IPthumb_l_cylinder_FPL_l_10_sidesite" pos="0.03521 -0.07024 0.03913" size="0.0005"/>
                             <body name="APL_l_APL-P6_l" pos="0 0 0">
-                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                               <joint name="APL_l_APL-P6_l_x" type="slide" axis="1 0 0" range="0.03135 0.03385"/>
                               <joint name="APL_l_APL-P6_l_y" type="slide" axis="0 1 0" range="0.00534 0.00634"/>
                               <joint name="APL_l_APL-P6_l_z" type="slide" axis="0 0 1" range="0.00745 0.01245"/>
@@ -1343,7 +1343,7 @@
                         <site name="SUP_l_SUP-P2_l" pos="0.01201 -0.051700000000000003 0.00107"/>
                         <site name="SUP_l_cylinder_SUP_l_2_sidesite" pos="0.002988 -0.04137 0.002661" size="0.0005"/>
                         <body name="BIClong_l_default" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="BIClong_l_default_x" type="slide" axis="1 0 0" range="-0.0055 0.01096"/>
                           <joint name="BIClong_l_default_y" type="slide" axis="0 1 0" range="-0.0392 -0.0282"/>
                           <joint name="BIClong_l_default_z" type="slide" axis="0 0 1" range="0.01 0.01358"/>
@@ -1351,7 +1351,7 @@
                         </body>
                         <site name="BIClong_l_BIClong-P11_l" pos="-0.002 -0.037499999999999999 0.002"/>
                         <body name="BICshort_l_default_l" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="BICshort_l_default_l_x" type="slide" axis="1 0 0" range="-0.0055 0.01096"/>
                           <joint name="BICshort_l_default_l_y" type="slide" axis="0 1 0" range="-0.0392 -0.0282"/>
                           <joint name="BICshort_l_default_l_z" type="slide" axis="0 0 1" range="0.01 0.01358"/>
@@ -1368,7 +1368,7 @@
                         <site name="ECU_l_torus_ECU_l_5_sidesite" pos="-0.009646 -0.2417 -0.03189" size="0.0005"/>
                         <site name="FCR_l_FCR-P2_l" pos="0.021100000000000001 -0.21942999999999999 -0.0012700000000000001"/>
                         <body name="FCU_l_FCU-P2_l" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="FCU_l_FCU-P2_l_x" type="slide" axis="1 0 0" range="0.00279 0.01869"/>
                           <joint name="FCU_l_FCU-P2_l_y" type="slide" axis="0 1 0" range="-0.1841 -0.1821"/>
                           <joint name="FCU_l_FCU-P2_l_z" type="slide" axis="0 0 1" range="-0.0069 -0.0002"/>
@@ -1377,7 +1377,7 @@
                         <site name="FCU_l_FCU-P3_l" pos="0.01082 -0.22327 -0.0096900000000000007"/>
                         <site name="PL_l_PL-P2_l" pos="0.025309999999999999 -0.23915 0.0027599999999999999"/>
                         <body name="PT_l_PT-P4_l" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="PT_l_PT-P4_l_x" type="slide" axis="1 0 0" range="0.0236 0.0254"/>
                           <joint name="PT_l_PT-P4_l_y" type="slide" axis="0 1 0" range="-0.1088 -0.0934"/>
                           <joint name="PT_l_PT-P4_l_z" type="slide" axis="0 0 1" range="-0.0198 -0.0094"/>
@@ -1395,7 +1395,7 @@
                         <site name="FDPM_l_FDPM-P2_l" pos="0.019060000000000001 -0.18643999999999999 -0.0078499999999999993"/>
                         <site name="FDPI_l_FDPI-P2_l" pos="0.020799999999999999 -0.18559999999999999 -0.0091500000000000001"/>
                         <body name="EDCL_l_EDCL-P2_l" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCL_l_EDCL-P2_l_x" type="slide" axis="1 0 0" range="-0.0095 0.0121"/>
                           <joint name="EDCL_l_EDCL-P2_l_y" type="slide" axis="0 1 0" range="-0.04018 -0.03508"/>
                           <joint name="EDCL_l_EDCL-P2_l_z" type="slide" axis="0 0 1" range="-0.01405 -0.01055"/>
@@ -1403,7 +1403,7 @@
                         </body>
                         <site name="EDCL_l_EDCL-P3_l" pos="0.0099299999999999996 -0.22303999999999999 -0.036179999999999997"/>
                         <body name="EDCR_l_EDCR-P2_l" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCR_l_EDCR-P2_l_x" type="slide" axis="1 0 0" range="-0.0082 0.0134"/>
                           <joint name="EDCR_l_EDCR-P2_l_y" type="slide" axis="0 1 0" range="-0.04121 -0.03611"/>
                           <joint name="EDCR_l_EDCR-P2_l_z" type="slide" axis="0 0 1" range="-0.01552 -0.01202"/>
@@ -1411,7 +1411,7 @@
                         </body>
                         <site name="EDCR_l_EDCR-P3_l" pos="0.0088199999999999997 -0.22366 -0.042840000000000003"/>
                         <body name="EDCM_l_EDCM-P2_l" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCM_l_EDCM-P2_l_x" type="slide" axis="1 0 0" range="-0.00764 0.01396"/>
                           <joint name="EDCM_l_EDCM-P2_l_y" type="slide" axis="0 1 0" range="-0.04078 -0.03568"/>
                           <joint name="EDCM_l_EDCM-P2_l_z" type="slide" axis="0 0 1" range="-0.01528 -0.01178"/>
@@ -1419,7 +1419,7 @@
                         </body>
                         <site name="EDCM_l_EDCM-P3_l" pos="0.0144 -0.22323000000000001 -0.042229999999999997"/>
                         <body name="EDCI_l_EDCI-P2_l" pos="0 0 0">
-                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                          <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                           <joint name="EDCI_l_EDCI-P2_l_x" type="slide" axis="1 0 0" range="-0.00852 0.01308"/>
                           <joint name="EDCI_l_EDCI-P2_l_y" type="slide" axis="0 1 0" range="-0.04048 -0.03538"/>
                           <joint name="EDCI_l_EDCI-P2_l_z" type="slide" axis="0 0 1" range="-0.01483 -0.01133"/>
@@ -1452,7 +1452,7 @@
                       <site name="ANC_l_ANC-P2_l" pos="-0.025319999999999999 -0.00124 -0.0060000000000000001"/>
                       <site name="SUP_l_SUP-P3_l" pos="-0.013599999999999999 -0.033840000000000002 -0.020129999999999999"/>
                       <body name="BRA_l_BRA-P3_l" pos="0 0 -0.00128">
-                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                         <joint name="BRA_l_BRA-P3_l_x" type="slide" axis="1 0 0" range="-0.0032 0.00498"/>
                         <joint name="BRA_l_BRA-P3_l_y" type="slide" axis="0 1 0" range="-0.0239 -0.01463"/>
                         <site name="BRA_l_BRA-P3_l"/>
@@ -1463,7 +1463,7 @@
                       <site name="ECU_l_ECU-P4_l" pos="-0.017930000000000001 -0.095729999999999996 -0.032779999999999997"/>
                       <site name="PT_l_PT-P2_l" pos="0.0084600000000000005 -0.033730000000000003 0.014319999999999999"/>
                       <body name="PT_l_PT-P3_l" pos="0 0 0">
-                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                         <joint name="PT_l_PT-P3_l_x" type="slide" axis="1 0 0" range="0.00554 0.01884"/>
                         <joint name="PT_l_PT-P3_l_y" type="slide" axis="0 1 0" range="-0.06946 -0.06086"/>
                         <joint name="PT_l_PT-P3_l_z" type="slide" axis="0 0 1" range="-0.00506 0.00944"/>
@@ -1500,7 +1500,7 @@
                     <geom name="DELT1hh_l_ellipsoid_DELT1_l" type="sphere" euler="-0.05847 -1.005 0.5704" pos="-0.0139 -0.0127 0.0262" size="0.03" rgba="0.19 0.83 0.78 0.2" group="2"/>
                     <site name="DELT2_l_DELT2-P1_l" pos="0.0046100000000000004 -0.13611000000000001 -0.0055999999999999999"/>
                     <body name="DELT2_l_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="DELT2_l_default_x" type="slide" axis="1 0 0" range="0 0.03804"/>
                       <joint name="DELT2_l_default_y" type="slide" axis="0 1 0" range="-0.0619 -0.06012"/>
                       <joint name="DELT2_l_default_z" type="slide" axis="0 0 1" range="-0.02532 -0.00208"/>
@@ -1519,12 +1519,12 @@
                     <site name="TMIN_l_TMIN-P1_l" pos="-0.0012700000000000001 -0.01259 -0.021999999999999999"/>
                     <site name="TMAJ_l_TMAJ-P1_l" pos="0.0099799999999999993 -0.054190000000000002 0.0056800000000000002"/>
                     <body name="TMAJ_l_default" pos="0.009 -0.05419 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="TMAJ_l_default_z" type="slide" axis="0 0 1" range="0.00568 0.009"/>
                       <site name="TMAJ_l_default"/>
                     </body>
                     <body name="TMAJ_l_default_0" pos="0.009 -0.05419 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="TMAJ_l_default_0_z" type="slide" axis="0 0 1" range="0.00568 0.009"/>
                       <site name="TMAJ_l_default_0"/>
                     </body>
@@ -1533,7 +1533,7 @@
                     <site name="LAT_TMAJhh_l_cylinder_TMAJ_l_1_sidesite" pos="0.009 -0.05419 0" size="0.0005"/>
                     <site name="PECM1_l_PECM1-P1_l" pos="0.011690000000000001 -0.041910000000000003 -0.0077999999999999996"/>
                     <body name="PECM1_l_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="PECM1_l_default_x" type="slide" axis="1 0 0" range="0.01615 0.02205"/>
                       <joint name="PECM1_l_default_y" type="slide" axis="0 1 0" range="-0.04045 -0.01975"/>
                       <joint name="PECM1_l_default_z" type="slide" axis="0 0 1" range="-0.00863 0.00577"/>
@@ -1542,7 +1542,7 @@
                     <site name="PEC12hum_l_cylinder_PECM1_l_2_sidesite" pos="0 0 0" size="0.0005"/>
                     <site name="PECM2_l_PECM2-P1_l" pos="0.01274 -0.042889999999999998 -0.0078499999999999993"/>
                     <body name="PECM2_l_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="PECM2_l_default_x" type="slide" axis="1 0 0" range="0.01453 0.02043"/>
                       <joint name="PECM2_l_default_y" type="slide" axis="0 1 0" range="-0.04568 -0.02498"/>
                       <joint name="PECM2_l_default_z" type="slide" axis="0 0 1" range="-0.00753 0.00687"/>
@@ -1551,7 +1551,7 @@
                     <site name="PEC12hum_l_cylinder_PECM2_l_2_sidesite" pos="0 0 0" size="0.0005"/>
                     <site name="PECM3_l_PECM3-P1_l" pos="0.01269 -0.043749999999999997 -0.0074999999999999997"/>
                     <body name="PECM3_l_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="PECM3_l_default_x" type="slide" axis="1 0 0" range="0.01243 0.01833"/>
                       <joint name="PECM3_l_default_y" type="slide" axis="0 1 0" range="-0.05157 -0.0401"/>
                       <joint name="PECM3_l_default_z" type="slide" axis="0 0 1" range="-0.000123 0.01807"/>
@@ -1560,12 +1560,12 @@
                     <site name="PEC3hum_l_cylinder_PECM3_l_2_sidesite" pos="0 0 0" size="0.0005"/>
                     <site name="LAT1_l_LAT1-P1_l" pos="0.010500000000000001 -0.03415 0.0065300000000000002"/>
                     <body name="LAT1_l_default" pos="0.01 -0.035 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT1_l_default_z" type="slide" axis="0 0 1" range="0.00653 0.008893"/>
                       <site name="LAT1_l_default"/>
                     </body>
                     <body name="LAT1_l_default_0" pos="0.01 -0.035 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT1_l_default_0_z" type="slide" axis="0 0 1" range="0.00653 0.009"/>
                       <site name="LAT1_l_default_0"/>
                     </body>
@@ -1574,14 +1574,14 @@
                     <site name="LAT_TMAJhh_l_cylinder_LAT1_l_1_sidesite" pos="0.01 -0.035 0" size="0.0005"/>
                     <site name="LAT2_l_LAT2-P1_l" pos="0.0096799999999999994 -0.040710000000000003 0.00611"/>
                     <body name="LAT2_l_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT2_l_default_x" type="slide" axis="1 0 0" range="0.008 0.00968"/>
                       <joint name="LAT2_l_default_y" type="slide" axis="0 1 0" range="-0.043 -0.04071"/>
                       <joint name="LAT2_l_default_z" type="slide" axis="0 0 1" range="0.00611 0.01"/>
                       <site name="LAT2_l_default"/>
                     </body>
                     <body name="LAT2_l_default_0" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT2_l_default_0_x" type="slide" axis="1 0 0" range="0.007999 0.00968"/>
                       <joint name="LAT2_l_default_0_y" type="slide" axis="0 1 0" range="-0.04339 -0.04071"/>
                       <joint name="LAT2_l_default_0_z" type="slide" axis="0 0 1" range="0.00611 0.0101"/>
@@ -1592,14 +1592,14 @@
                     <site name="LAT_TMAJhh_l_cylinder_LAT2_l_1_sidesite" pos="0 1.735e-18 0" size="0.0005"/>
                     <site name="LAT3_l_LAT3-P1_l" pos="0.01208 -0.039219999999999998 0.0041599999999999996"/>
                     <body name="LAT3_l_default" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT3_l_default_x" type="slide" axis="1 0 0" range="0.01 0.01208"/>
                       <joint name="LAT3_l_default_y" type="slide" axis="0 1 0" range="-0.041 -0.03922"/>
                       <joint name="LAT3_l_default_z" type="slide" axis="0 0 1" range="0.00416 0.009"/>
                       <site name="LAT3_l_default"/>
                     </body>
                     <body name="LAT3_l_default_0" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="LAT3_l_default_0_x" type="slide" axis="1 0 0" range="0.01 0.01208"/>
                       <joint name="LAT3_l_default_0_y" type="slide" axis="0 1 0" range="-0.041 -0.03922"/>
                       <joint name="LAT3_l_default_0_z" type="slide" axis="0 0 1" range="0.00416 0.009"/>
@@ -1642,7 +1642,7 @@
                     <site name="BICshort_l_BICshort-P5_l" pos="0.022800000000000001 -0.1754 0.0063"/>
                     <site name="BRA_l_BRA-P1_l" pos="0.0067999999999999996 -0.1739 0.0035999999999999999"/>
                     <body name="BRA_l_BRA-P2_l" pos="0 0 0">
-                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+                      <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
                       <joint name="BRA_l_BRA-P2_l_x" type="slide" axis="1 0 0" range="0.0068 0.01894"/>
                       <joint name="BRA_l_BRA-P2_l_y" type="slide" axis="0 1 0" range="-0.2856 -0.1739"/>
                       <joint name="BRA_l_BRA-P2_l_z" type="slide" axis="0 0 1" range="0.0036 0.01105"/>
@@ -1692,42 +1692,42 @@
             <site name="TMAJ_l_TMAJ-P2_l" pos="-0.10264 -0.10319 0.058290000000000002"/>
             <site name="TMAJ_l_TMAJ-P3_l" pos="-0.10489 -0.10895000000000001 0.071169999999999997"/>
             <body name="LAT1_l_default_1" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT1_l_default_1_x" type="slide" axis="1 0 0" range="-0.08157 -0.07947"/>
               <joint name="LAT1_l_default_1_y" type="slide" axis="0 1 0" range="-0.08581 -0.05061"/>
               <joint name="LAT1_l_default_1_z" type="slide" axis="0 0 1" range="0.02188 0.03628"/>
               <site name="LAT1_l_default_1"/>
             </body>
             <body name="LAT1_l_default_2" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT1_l_default_2_x" type="slide" axis="1 0 0" range="-0.1121 -0.1064"/>
               <joint name="LAT1_l_default_2_y" type="slide" axis="0 1 0" range="-0.09779 -0.04699"/>
               <joint name="LAT1_l_default_2_z" type="slide" axis="0 0 1" range="0.05322 0.09522"/>
               <site name="LAT1_l_default_2"/>
             </body>
             <body name="LAT2_l_default_1" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT2_l_default_1_x" type="slide" axis="1 0 0" range="-0.0905 -0.0764"/>
               <joint name="LAT2_l_default_1_y" type="slide" axis="0 1 0" range="-0.1022 -0.0717"/>
               <joint name="LAT2_l_default_1_z" type="slide" axis="0 0 1" range="0.01808 0.03098"/>
               <site name="LAT2_l_default_1"/>
             </body>
             <body name="LAT2_l_default_2" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT2_l_default_2_x" type="slide" axis="1 0 0" range="-0.1299 -0.1005"/>
               <joint name="LAT2_l_default_2_y" type="slide" axis="0 1 0" range="-0.1397 -0.07529"/>
               <joint name="LAT2_l_default_2_z" type="slide" axis="0 0 1" range="0.05258 0.1247"/>
               <site name="LAT2_l_default_2"/>
             </body>
             <body name="LAT3_l_default_1" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT3_l_default_1_x" type="slide" axis="1 0 0" range="-0.112 -0.05678"/>
               <joint name="LAT3_l_default_1_y" type="slide" axis="0 1 0" range="-0.133 -0.09893"/>
               <joint name="LAT3_l_default_1_z" type="slide" axis="0 0 1" range="0.0213 0.0386"/>
               <site name="LAT3_l_default_1"/>
             </body>
             <body name="LAT3_l_default_2" pos="0 0 0">
-              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+              <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
               <joint name="LAT3_l_default_2_x" type="slide" axis="1 0 0" range="-0.1311 -0.09449"/>
               <joint name="LAT3_l_default_2_y" type="slide" axis="0 1 0" range="-0.1755 -0.1011"/>
               <joint name="LAT3_l_default_2_z" type="slide" axis="0 0 1" range="0.04406 0.1342"/>
@@ -1747,14 +1747,14 @@
         <site name="PECM1_l_PECM1-P2_l" pos="0.0032100000000000002 -0.00012999999999999999 -0.051130000000000002"/>
       </body>
       <body name="PECM1_r_default_0" pos="0 0 0">
-        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
         <joint name="PECM1_r_default_0_x" type="slide" axis="1 0 0" range="-0.00972 0.00958"/>
         <joint name="PECM1_r_default_0_y" type="slide" axis="0 1 0" range="-0.01509 0.03151"/>
         <joint name="PECM1_r_default_0_z" type="slide" axis="0 0 1" range="0.08244 0.1266"/>
         <site name="PECM1_r_default_0"/>
       </body>
       <body name="PECM2_r_default_0" pos="0 0 0">
-        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
         <joint name="PECM2_r_default_0_x" type="slide" axis="1 0 0" range="0.02018 0.02148"/>
         <joint name="PECM2_r_default_0_y" type="slide" axis="0 1 0" range="-0.04165 0.00155"/>
         <joint name="PECM2_r_default_0_z" type="slide" axis="0 0 1" range="0.1042 0.1269"/>
@@ -1765,7 +1765,7 @@
       <site name="Thorax_r_ellipsoid_PECM2_r_4_sidesite" pos="0.02948 -0.04178 0.06401" size="0.0005"/>
       <geom name="Thorax_r_ellipsoid_PECM2_r" type="sphere" euler="0.04346 -0.332 0.1899" pos="-0.0386 -0.1273 0.0709" size="0.08" rgba="0.19 0.83 0.78 0.2" group="2"/>
       <body name="PECM3_r_default_0" pos="0.02984 0 0.1151">
-        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
         <joint name="PECM3_r_default_0_y" type="slide" axis="0 1 0" range="-0.07078 -0.0269"/>
         <site name="PECM3_r_default_0"/>
       </body>
@@ -1780,14 +1780,14 @@
       <site name="LAT3_r_LAT3-P4_r" pos="-0.11157 -0.19386999999999999 0.055320000000000001"/>
       <site name="LAT3_r_LAT3-P5" pos="-0.071169999999999997 -0.24858 0.0090699999999999999"/>
       <body name="PECM1_l_default_0" pos="0 0 0">
-        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
         <joint name="PECM1_l_default_0_x" type="slide" axis="1 0 0" range="-0.00972 0.00958"/>
         <joint name="PECM1_l_default_0_y" type="slide" axis="0 1 0" range="-0.01509 0.03151"/>
         <joint name="PECM1_l_default_0_z" type="slide" axis="0 0 1" range="-0.1266 -0.08244"/>
         <site name="PECM1_l_default_0"/>
       </body>
       <body name="PECM2_l_default_0" pos="0 0 0">
-        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
         <joint name="PECM2_l_default_0_x" type="slide" axis="1 0 0" range="0.02018 0.02148"/>
         <joint name="PECM2_l_default_0_y" type="slide" axis="0 1 0" range="-0.04165 0.00155"/>
         <joint name="PECM2_l_default_0_z" type="slide" axis="0 0 1" range="-0.1269 -0.1042"/>
@@ -1798,7 +1798,7 @@
       <site name="Thorax_l_ellipsoid_PECM2_l_4_sidesite" pos="0.02948 -0.04178 -0.06401" size="0.0005"/>
       <geom name="Thorax_l_ellipsoid_PECM2_l" type="sphere" euler="-0.04346 0.332 0.1899" pos="-0.0386 -0.1273 -0.0709" size="0.08" rgba="0.19 0.83 0.78 0.2" group="2"/>
       <body name="PECM3_l_default_0" pos="0.02984 0 -0.1151">
-        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="2" conaffinity="2"/>
+        <geom size="0.0005 0.0005 0.0005" rgba="0.0 0.0 1.0 0.0" contype="0" conaffinity="0"/>
         <joint name="PECM3_l_default_0_y" type="slide" axis="0 1 0" range="-0.07078 -0.0269"/>
         <site name="PECM3_l_default_0"/>
       </body>

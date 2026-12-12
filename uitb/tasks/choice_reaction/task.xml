@@ -3,6 +3,7 @@
     <compiler angle="radian"/>
     <option timestep="0.002"/>
     <default>
+        <geom contype="0" conaffinity="0"/>
         <site rgba="0.5 0.5 0.5 0.0"/>
     </default>
     <asset>
