@@ -170,10 +170,11 @@ if __name__ == "__main__":
             reward += r
 
             if args.logging:
-                action_logger.log(episode_idx,
-                                  {"steps": state["steps"], "timestep": state["timestep"], "action": action.copy(),
-                                   "reward": r})
+                step, timestep = state["steps"], state["timestep"]
                 state = simulator.get_state()
+                action_logger.log(episode_idx,
+                                  {"step": step, "timestep": timestep, "action": action.copy(),
+                                   "ctrl": state["ctrl"], "reward": r})
                 state.update(info)
                 state_logger.log(episode_idx, state)
 
