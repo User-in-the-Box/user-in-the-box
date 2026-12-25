@@ -237,9 +237,10 @@ if __name__=="__main__":
     obs, r, terminated, truncated, info = simulator.step(action)
 
     if args.logging:
-      action_logger.log(0, {"steps": state["steps"], "timestep": state["timestep"], "action": action.copy(),
-                            "reward": r})
+      step, timestep = state["steps"], state["timestep"]
       state = simulator.get_state()
+      action_logger.log(0, {"step": step, "timestep": timestep, "action": action.copy(),
+                            "ctrl": state["ctrl"], "reward": r})
       state.update(info)
       state_logger.log(0, state)
 
