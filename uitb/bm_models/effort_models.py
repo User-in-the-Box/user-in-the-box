@@ -97,9 +97,12 @@ class CumulativeFatigue(BaseEffortModel):
     idxs = self._MA < TL
     rR[idxs] = self._R
 
+    # Fatigued part of the muscle, recovers into the resting part
+    MF = 1 - self._MA - self._MR
+
     # Calculate MA, MR
     self._MA += (C - self._F*self._MA)*self._dt
-    self._MR += (-C + rR*self._MR)*self._dt
+    self._MR += (-C + rR*MF)*self._dt
 
     # Not sure if these are needed
     self._MA = np.clip(self._MA, 0, 1)
